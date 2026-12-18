@@ -1,4 +1,4 @@
 fun main(){
-    println("Hello, Kotlin Backend yyyyyyyyyyy Development!")
+    println("Hello, Kotlin Backend Development!")
 
 }
